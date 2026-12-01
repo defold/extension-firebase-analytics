@@ -14,7 +14,7 @@ Find the version you want for both extensions, copy the URLs to the ZIP archives
 
 ![](add-dependency.png)
 
-Firebase Android SDK 34.x requires Android API level 23 or newer. Firebase Apple SDK 12.x requires iOS 15.0 or newer.
+The SDKs in Firebase Android BoM 35.x require Android API level 24 or newer. Firebase Apple SDK 13.x requires iOS 15.0 or newer.
 
 
 ## Setup
